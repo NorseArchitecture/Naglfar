@@ -35,7 +35,7 @@ bun run test               # rebuilds first, then pins the emitted output — bu
 dotnet test Naglfar.slnx   # FluentTokenSeed + packaging tests over the generated .NET surface
 ```
 
-Requires Bun for install, build, test and pack, and the .NET 11 preview SDK pinned by `global.json`. The pipeline's output is test-pinned from both directions: [`test/build.test.js`](test/build.test.js) asserts what the build emits (the `--bifrost-seam` gradient included), and [`tests/DesignSystem.Tokens.Tests`](tests/DesignSystem.Tokens.Tests) asserts what the .NET package carries.
+Requires Bun for install, build, test and pack, and the .NET 11 SDK pinned by `global.json`. The pipeline's output is test-pinned from both directions: [`test/build.test.js`](test/build.test.js) asserts what the build emits (the `--bifrost-seam` gradient included), and [`tests/DesignSystem.Tokens.Tests`](tests/DesignSystem.Tokens.Tests) asserts what the .NET package carries.
 
 ## The cosmos
 
